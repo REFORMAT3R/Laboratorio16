@@ -22,6 +22,99 @@
             <span id="iterar">0</span>
             <button id="btnMas">+</button>
             <button id="btnMenos">-</button>
+            <p id="mensaje"></p>
+
+            <input type="text" id="textoIngresado" placeholder="Escribe algo">
+            <button id="btnAgregar">Agregar</button>
+            <button id="btnEliminar">Eliminar último</button>
+            <ul id="miLista"></ul>
+            <p id="mensajeLista"></p>
+
+            <h2>Formulario</h2>
+
+            <form id="miFormulario">
+                <label>Nombre:</label>
+                <input type="text" id="nombre"><br><br>
+
+                <label>Correo:</label>
+                <input type="text" id="correo"><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <h2>Galería</h2>
+            <img id="imgGrande" src="https://upload.wikimedia.org/wikipedia/commons/1/12/Full_image_of_Tung_Tung_Tung_Sahur.png" width="300">
+            <div id="miniaturas">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Full_image_of_Tung_Tung_Tung_Sahur.png" class="imagen" width="70">
+                <img src="https://brushme.com/static/uploads/media/products/product_12925_68348a339f0223.48585529.jpg" class="imagen" width="70">
+                <img src="https://i.scdn.co/image/ab67616d0000b273a66ab55e5a83d21cf71d1e14" class="imagen" width="70">
+            </div>
+
+            <button id="btnTabla">Generar Tabla</button>
+            <div id="contenedorTabla"></div>
+
+            <ul id="listaFrutas">
+                <li>Manzana</li>
+                <li>Banana</li>
+                <li>Naranja</li>
+            </ul>
+
+            <div id="cuadrado"></div>
+            <button id="btnMover">Mover</button>
+            <button id="btnReiniciar">Reiniciar</button>
+
+            <h2>CRUD de Usuarios</h2>
+
+            <form id="formUsuario">
+                <input type="text" id="nuevoNombre" placeholder="Nombre">
+                <input type="number" id="edad" placeholder="Edad">
+                <button type="submit">Agregar</button>
+            </form>
+
+            <table id="tablaUsuarios" border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Edad</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tbodyUsuarios"></tbody>
+            </table>
+
+            <p id="resultado"></p>
+
+            <ul id="listaProductos"></ul>
+
+            <div id="datosUsuario"></div>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Autor</th>
+                    </tr>
+                </thead>
+                <tbody id="tbodyLibros"></tbody>
+            </table>
+
+            <input type="text" id="nombreUsuario" placeholder="Escribe tu nombre">
+            <button id="btnGuardar">Guardar</button>
+
+            <ul id="listaTareas"></ul>
+
+            <form id="formPerfil">
+                <input type="text" id="nombreOtro" placeholder="Nombre">
+                <input type="number" id="edadOtro" placeholder="Edad">
+                <input type="text" id="paisOtro" placeholder="País">
+                <button type="submit">Guardar Perfil</button>
+            </form>
+
+            <h2>Perfil Guardado</h2>
+            <p id="perfilNombre"></p>
+            <p id="perfilEdad"></p>
+            <p id="perfilPais"></p>
+
         </section>
     </main>
     <script src="main.js"></script>

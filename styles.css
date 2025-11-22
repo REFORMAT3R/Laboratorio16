@@ -2,3 +2,20 @@
     background-color: #222;
     color: white;
 }
+#cuadrado {
+    width: 80px;
+    height: 80px;
+    background: red;
+    margin-top: 20px;
+    position: relative;
+    left: 0;
+}
+
+.mover {
+    animation: moverDerecha 2s forwards;
+}
+
+@keyframes moverDerecha {
+    0% { left: 0; }
+    100% { left: 300px; }
+}
